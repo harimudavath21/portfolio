@@ -15,7 +15,7 @@ With a strong analytical mindset and problem-solving drive, I craft user-focused
   years: "2022 - 2026",
   socialLinks: {
     github: "https://github.com/harimudavath21",
-    linkedin: "https://linkedin.com/in/mudavath-hariprasad-41a2372a5",
+    linkedin: "https://linkedin.com/in/mudavath-hariprasad-a25a67428",
     leetcode: "https://leetcode.com/u/harimudavath21/",
     hackerrank: "https://www.hackerrank.com/profile/harimudavath576",
     email: "mailto:hariprasad4876@gmail.com",
