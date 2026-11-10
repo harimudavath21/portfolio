@@ -30,7 +30,7 @@ export default function Projects() {
             Featured <span className="text-gradient">Projects</span>
           </h2>
           <p className="mt-4 text-base sm:text-lg text-muted-foreground">
-            Explore my real-world applications engineered with Machine Learning, Computer Vision, Generative AI, and full-stack Flask frameworks.
+            Explore my real-world applications engineered with Machine Learning, Computer Vision, Generative AI, Streamlit, and full-stack frameworks.
           </p>
         </div>
 

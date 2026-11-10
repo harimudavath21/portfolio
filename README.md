@@ -12,7 +12,7 @@ Modern, responsive, and high-converting personal portfolio website built for **M
 - **Skills Grid:** Interactive skills showcase categorized by Languages, Machine Learning & AI, Web Technologies, Databases, and Tools.
 - **Projects Showcase:** Detailed card grid featuring:
   1. *Hybrid Serenity Sync* (AI Emotion Detection System with Explainable AI & Gen AI).
-  2. *Bitcoin Price Prediction* (ML Cryptocurrency Forecasting Pipeline with XGBoost & Flask).
+  2. *Academic Integrity Management System (AIMS)* (Streamlit & MySQL Workflow Application).
   - Includes interactive detail modal popups & direct code repository links.
 - **Education & Credentials:** Academic timeline at Global Institute of Engineering & Technology, plus verified Infosys Springboard certifications.
 - **Working Contact Form:** Interactive form with one-click copy actions for email (`hariprasad4876@gmail.com`) and phone (`+91 6300497963`).

@@ -121,7 +121,7 @@ export default function About() {
                   My work combines hands-on expertise in Python, TensorFlow, and OpenCV with full-stack development using Flask, SQL databases, and responsive modern web architectures.
                 </p>
                 <p>
-                  Whether training computer vision models with Explainable AI or predicting financial trends, I focus on clean code, testability, and real-world impact.
+                  Whether training computer vision models with Explainable AI or architecting full-stack integrity and workflow applications, I focus on clean code, testability, and real-world impact.
                 </p>
               </div>
 

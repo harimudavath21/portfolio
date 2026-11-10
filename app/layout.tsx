@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     url: "https://mudavath-hariprasad.vercel.app",
     title: "Mudavath Hariprasad | Portfolio",
     description:
-      "Explore Mudavath Hariprasad's projects in AI emotion detection, machine learning price forecasting, and full-stack software engineering.",
+      "Explore Mudavath Hariprasad's projects in AI emotion detection, academic integrity management, and full-stack software engineering.",
     siteName: "Mudavath Hariprasad Portfolio",
   },
   twitter: {

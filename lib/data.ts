@@ -52,10 +52,10 @@ export const skillsData = [
   {
     category: "Web & Databases",
     skills: [
+      { name: "Streamlit", level: 88, icon: "Layout" },
       { name: "Flask", level: 85, icon: "Server" },
-      { name: "MySQL", level: 82, icon: "Database" },
+      { name: "MySQL", level: 85, icon: "Database" },
       { name: "REST APIs", level: 80, icon: "Globe" },
-      { name: "Responsive Design", level: 88, icon: "Smartphone" },
     ],
   },
   {
@@ -92,25 +92,25 @@ export const projectsData = [
     image: "/images/serenity-sync.jpg",
   },
   {
-    id: "bitcoin-prediction",
-    title: "Bitcoin Price Prediction System",
-    subtitle: "Machine Learning Cryptocurrency Forecasting Interface",
+    id: "aims",
+    title: "Academic Integrity Management System (AIMS)",
+    subtitle: "Streamlit & MySQL Integrity Case Workflow Platform (2026)",
     description:
-      "A machine learning forecasting pipeline trained on historical cryptocurrency market data utilizing Linear Regression, Random Forest, and XGBoost models for price trend prediction.",
+      "An academic integrity management application developed with Streamlit and MySQL to manage misconduct cases, similarity flags, reviewer assignments, and due-process workflows.",
     longDescription:
-      "Predictive financial analytics dashboard designed to forecast Bitcoin price fluctuations. Built with complete EDA pipelines, feature engineering techniques, and multi-model evaluations (Linear Regression, Random Forest, and XGBoost). Visualizations are generated dynamically, and real-time predictions are served through a lightweight Flask web interface.",
-    tags: ["Python", "Pandas", "NumPy", "Scikit-Learn", "XGBoost", "Flask", "Matplotlib"],
+      "Academic Integrity Management System (AIMS) is a comprehensive web application designed to streamline academic misconduct investigations and case oversight. Built with a responsive Streamlit interface and structured MySQL database, it enables institutions to manage similarity flags, maintain transparent review workflows, assign reviewers, track appeal outcomes, and ensure fair due-process procedures.",
+    tags: ["Python", "Streamlit", "MySQL", "Workflow Management", "Database Design"],
     featured: true,
-    github: "https://github.com/harimudavath21/bitcoin-price-prediction",
+    github: "https://github.com/harimudavath21/academic-integrity-management-system",
     demo: "#",
     bullets: [
-      "Built ML model pipelines to predict Bitcoin price trends based on historical market data.",
-      "Executed end-to-end data preprocessing, feature engineering, and exploratory data analysis (EDA).",
-      "Trained and cross-validated Linear Regression, Random Forest, and XGBoost models.",
-      "Visualized actual vs predicted trend lines using Matplotlib & Seaborn graphs.",
-      "Developed a Flask-based prediction interface for instant interactive forecasting.",
+      "Developed an academic integrity management application using Streamlit for the frontend and MySQL for database management.",
+      "Designed a workflow to manage academic integrity cases, similarity flags, and supporting evidence.",
+      "Structured case management activities covering reviewer assignments, case timelines, and appeal outcomes.",
+      "Focused on maintaining transparent case workflows and supporting fair review and due-process procedures.",
+      "Organized application data around learners, assessments, submissions, similarity reports, and integrity rules.",
     ],
-    image: "/images/bitcoin-prediction.jpg",
+    image: "/images/aims.jpg",
   },
 ];
 
